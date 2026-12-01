@@ -15,9 +15,7 @@ public:
         while(low < high) {
             long long mid = low + (high - low) / 2;
 
-            long long count = mid/a + mid/b + mid/c
-                            - mid/ab - mid/bc - mid/ac
-                            + mid/abc;
+            long long count = mid/a + mid/b + mid/c - mid/ab - mid/bc - mid/ac + mid/abc;
 
             if(count < n)
                 low = mid + 1;
