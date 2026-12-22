@@ -1,22 +1,21 @@
 class Solution {
-public:
-    void solve(vector<int>& candidates, int target, vector<vector<int>>& ans, vector<int>& temp, int index) {
-        if(target == 0) {
-            ans.push_back(temp);
+private:
+    void recur(vector<int>& candidates, int target, vector<vector<int>>& ans, vector<int>& inter, int i, int sum) {
+        if(sum == target) {
+            ans.push_back(inter);
             return;
         }
-        if(target < 0 or index >= candidates.size()) return;
-        temp.push_back(candidates[index]);
-        target -= candidates[index];
-        solve(candidates, target, ans, temp, index);
-        temp.pop_back();
-        target += candidates[index];
-        solve(candidates, target, ans, temp, index + 1);
+        if(sum > target or i >= candidates.size()) return;
+        recur(candidates, target, ans, inter, i + 1, sum);
+        inter.push_back(candidates[i]);
+        recur(candidates, target, ans, inter, i , sum + candidates[i]);
+        inter.pop_back();
     }
+public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
-        vector<vector<int>> ans;
-        vector<int> temp;
-        solve(candidates, target, ans, temp, 0);
+        vector<vector<int>>ans;
+        vector<int>inter;
+        recur(candidates, target, ans, inter, 0, 0);
         return ans;
     }
 };
