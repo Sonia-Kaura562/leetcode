@@ -338,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Sonia-Kaura562/leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Sonia-Kaura562/leetcode/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/Sonia-Kaura562/leetcode/tree/master/0493-reverse-pairs) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Sonia-Kaura562/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0875-koko-eating-bananas](https://github.com/Sonia-Kaura562/leetcode/tree/master/0875-koko-eating-bananas) |
@@ -503,4 +504,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sonia-Kaura562/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sonia-Kaura562/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
