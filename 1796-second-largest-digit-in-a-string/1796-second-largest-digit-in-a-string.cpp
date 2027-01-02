@@ -3,9 +3,9 @@ public:
     int secondHighest(string s) {
         int firstLar = -1;
         int secLar = -1;
-        for(char curr : s) {
-            if(isdigit(curr)) {
-                int i = curr - '0';
+        for(char ch : s) {
+            if(isdigit(ch)) {
+                int i = ch - '0';
                 if(firstLar < i) {
                     secLar = firstLar;
                     firstLar = i;
